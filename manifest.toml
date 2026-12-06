@@ -10,7 +10,7 @@ maintainers = ["Tagada"]
 description.en = "Print sticker labels!"
 description.fr = "Imprimer des stickers !"
 
-version = "2026.05.18~ynh1"
+version = "2026.12.05~ynh1"
 
 [upstream]
 license = "GPL-3.0-or-later"
@@ -41,8 +41,8 @@ ram.runtime = "50M"
 [resources]
 
     [resources.sources.main]
-    url = "https://framagit.org/stickoeur/diagnostickoeur/-/archive/7dbd77119f6d1545dcfc6ec11eff07ce5dc02c43/diagnostickoeur-7dbd77119f6d1545dcfc6ec11eff07ce5dc02c43.tar.bz2"
-    sha256 = "5a8f9eafbcd4117bd6238d5a3d333a4eb939e7e70333785f47c61032d6120be9"
+    url = "https://framagit.org/stickoeur/diagnostickoeur/-/archive/f8cb76f6a2ade473efd34db2afc6c3b468cbeb79/diagnostickoeur-f8cb76f6a2ade473efd34db2afc6c3b468cbeb79.tar.bz2"
+    sha256 = "3654f8b88f8eabfcc2ad198437f16eb2e0879ee6886e0bf7e18f9407feaf4895"
 
     autoupdate.strategy = "latest_gitlab_commit"
 
